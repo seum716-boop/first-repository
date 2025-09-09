@@ -1,5 +1,9 @@
 def print_hello():
-    print("Hello World!!")
+    print("Hello")
+
+def print KIT():
+    print("Kumoh National Institue of Technology.")
 
 if _name_ == '_main_':
+    print_KIT()
     print_hello()
