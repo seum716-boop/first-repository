@@ -1,0 +1,3 @@
+def print_KIT():
+    print("KIT")
+print_KIT()
